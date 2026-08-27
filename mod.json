@@ -1,0 +1,27 @@
+{
+	"geode": "5.8.2",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "zyyedev.multiplayereditor",
+	"name": "Multiplayer Editor",
+	"version": "v0.0.5",
+	"developer": "ZyyeDev",
+	"description": "Multiplayer Collab Editor",
+    "resources": {	
+        "sprites": [
+            "resources/*.png"
+        ]
+    },
+	"dependencies": {
+		"geode.node-ids": ">=1.11.0"
+	},
+	"tags": ["editor", "online", "utility"],
+	"links": {
+		"community": "https://discord.gg/eCfmxKgQpU",
+		"source": "https://github.com/ZyyeDev/MultiplayerEditor"
+	}
+}
